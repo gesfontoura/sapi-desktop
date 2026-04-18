@@ -27,7 +27,7 @@ npm install electron --save-dev
 To get up and running from your command line:
 
 ```sh
-git clone https://github.com/gesf/sapi-desktop.git
+git clone https://github.com/gesfontoura/sapi-desktop.git
 cd sapi-desktop
 npm install
 npm run start
