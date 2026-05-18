@@ -1,17 +1,19 @@
-# Permission Notice (disclaimer)
+## Permission Notice
 
-## Use, copy or redistribution
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to use,
+copy, modify, and distribute the Software for any purpose, with or without
+modification.
 
-_Unauthorized_ copy, use or redistribution of the project (i.e. source code, media or any content / document) - fully or in part - via any form and medium, is strictly prohibited.
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-3rd party software is used to enhance the service / product. These same software are still bound to their own licenses and their usage, copy or redistribution should be done accordingly, however please take the project (as a whole), as a proprietary idea / concept and confidential - thus the above paragraph applies and the infringement of this same copyright note results in an Intellectual Property (IP) violation.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM,
+OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
 
-Any subsequent / additional changes to the source code, by another author - where the author keeps the copyright to the written code - should still make or keep the idea / project / product, a property of its original creator (the "Author").
-
-Any explicity copyright or author note in any file or source code - where the author's name is the same as this document's author, should - be considered / correspond to / fallback to - mean property of (the owner / creator):
-
-@copyright 2024 - Gonçalo Fontoura
-
-***
-
-Author: Gonçalo Fontoura | Created: 1710429573 | Last Updated: 1710429573
+@copyright 2026 - Gonçalo Fontoura
